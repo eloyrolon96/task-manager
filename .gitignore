@@ -1,0 +1,12 @@
+# .NET
+backend/TaskManager.API/bin/
+backend/TaskManager.API/obj/
+backend/TaskManager.API/appsettings.json
+
+# React
+frontend/task-manager/node_modules/
+frontend/task-manager/build/
+
+# General
+.DS_Store
+*.user
